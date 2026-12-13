@@ -16,14 +16,17 @@ a{color:inherit;-webkit-tap-highlight-color:transparent}
 .dots{height:14px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2728%27%20height%3D%2714%27%20viewBox%3D%270%200%2028%2014%27%3E%3Cpath%20d%3D%27M7%201L13%207L7%2013L1%207Z%27%20fill%3D%27%23c8252c%27/%3E%3Ccircle%20cx%3D%2721%27%20cy%3D%277%27%20r%3D%272.4%27%20fill%3D%27%231d4e9e%27/%3E%3C/svg%3E") repeat-x center/28px 14px}
 /* header */
 .hero{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 50% 0%,#3b7fd0 0%,var(--blue) 70%);color:#fff;text-align:center;padding:30px 0 0}
-.hero .sun{position:absolute;width:120px;height:120px;right:6%;top:18px;opacity:.95}
+.hero .sun{position:absolute;width:150px;height:150px;right:5%;top:10px}
+.hero .sun .rays{transform-origin:60px 60px;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero .emblem{display:block;width:84px;height:84px;margin:0 auto 8px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.25))}
 .hero .olz{position:absolute;width:150px;height:150px;color:rgba(255,255,255,.08);left:-30px;top:30px}
 .hero .olz.r{left:auto;right:-40px;top:auto;bottom:40px}
 .hero .horns{width:84px;height:42px;color:var(--gold);display:block;margin:0 auto 6px}
 .hero h1{font:900 clamp(32px,7.4vw,58px)/1.05 Nunito,system-ui,sans-serif;margin:0;text-shadow:0 3px 0 rgba(0,0,0,.18)}
 .hero .bur{font:800 clamp(17px,3.6vw,22px) Nunito,system-ui,sans-serif;color:var(--gold);margin-top:6px}
 .hero p{margin:12px auto 0;max-width:600px;opacity:.93;font-size:clamp(15px,3.6vw,17px);padding:0 8px}
-.hero .ger{display:block;width:min(340px,70vw);height:auto;margin:16px auto -2px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.18))}
+.hero .ger{display:block;width:min(520px,94vw);height:auto;margin:10px auto 0}
 .ground{height:18px;background:var(--green)}
 /* chips */
 .chips{position:sticky;top:0;z-index:5;background:rgba(251,246,236,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:2px solid var(--line)}
@@ -84,7 +87,7 @@ body{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}main{
 /* phones */
 @media (max-width:640px){
  body{font-size:16px}
- .hero{padding-top:20px}.hero .sun{width:72px;height:72px;right:10px;top:10px}
+ .hero{padding-top:18px}.hero .sun{width:88px;height:88px;right:4px;top:4px}.hero .emblem{width:62px;height:62px}
  .grid,.more .grid{grid-template-columns:repeat(2,1fr);gap:14px}
  .card{padding:5px;border-width:2px;border-radius:16px}
  .thumb{border-radius:11px}
