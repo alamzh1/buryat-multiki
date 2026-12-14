@@ -32,7 +32,7 @@ a{color:inherit;-webkit-tap-highlight-color:transparent}
 .chips .wrap::-webkit-scrollbar{display:none}
 .chip{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 14px;border-radius:999px;background:#fff;border:2px solid var(--line);text-decoration:none;font:800 15px Nunito,system-ui,sans-serif;white-space:nowrap}
 .chip i{width:10px;height:10px;border-radius:50%;display:inline-block}
-.g1 i,.tag.g1{background:var(--red)}.g2 i,.tag.g2{background:var(--blue2)}.g3 i,.tag.g3{background:var(--green)}
+.g1 i,.tag.g1{background:var(--red)}.g2 i,.tag.g2{background:var(--blue2)}.g3 i,.tag.g3{background:var(--green)}.g4 i,.tag.g4{background:#d0831c}
 /* sections */
 section{scroll-margin-top:70px}
 h2{display:flex;align-items:center;justify-content:center;gap:12px;text-align:center;font:900 clamp(24px,5.4vw,32px)/1.15 Nunito,system-ui,sans-serif;margin:34px 0 4px}
