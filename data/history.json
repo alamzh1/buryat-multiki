@@ -1,0 +1,25 @@
+{
+ "note": "Рилсы «История бурят». Новый выпуск добавляется только после выхода в Instagram (поле date).",
+ "items": [
+  {"n": 1, "date": "2026-12-22", "title": "Тайна Цыбикова",
+   "lead": "Где спрятать фотоаппарат, если за один снимок могут казнить?",
+   "text": "Учёный-бурят Гомбожаб Цыбиков нашёл ответ в 1900 году: камера в молитвенном барабане и съёмка через отверстия. Так в журнале National Geographic появились одни из первых снимков закрытой Лхасы.",
+   "notes": ["Число снимков в источниках разное: РГО пишет «порядка 200», а в опубликованном списке 1905 года названы 32.", "Фотографии в ролике нарисованы, это не настоящие снимки Цыбикова."],
+   "sources": [["Русское географическое общество", "https://tsybikov.rgo.ru/"], ["РГО: «Миссия невыполнима»", "https://rgo.ru/activity/redaction/news/missiya-nevypolnima-tibet-glazami-gombozhaba-tsybikova/"], ["Лента.ру", "https://lenta.ru/articles/2024/01/08/tibet/"], ["Вокруг света", "https://www.vokrugsveta.ru/articles/missiya-nevypolnima-kak-poddannyi-rossiiskoi-imperii-pronik-v-lkhasu-i-vernulsya-zhivym-id849816/"], ["Википедия (англ.)", "https://en.wikipedia.org/wiki/Gombojab_Tsybikov"]]},
+  {"n": 2, "date": "2026-12-23", "title": "Что было в коробе",
+   "lead": "Он попросил поднять его из-под земли через 30 лет, а через 75 обещал вернуться.",
+   "text": "Хамбо-лама Даши-Доржо Итигэлов, 1927 год. Что увидели люди, когда в сентябре 2002 года при экспертах открыли кедровый короб.",
+   "notes": ["Для верующих состояние тела это чудо, учёные предлагают разные объяснения. Поэтому в ролике сказано «учёные спорят».", "Лица, одежда и обстановка в ролике условные."],
+   "sources": [["АиФ", "https://aif.ru/society/netlennyy_starec_zhizn_i_smert_hambo_lamy_itigelova"], ["Новая газета", "https://novayagazeta.ru/amp/articles/2012/09/14/51441-lama-i-smert"], ["Российская газета", "https://rg.ru/2004/12/02/lama.html"], ["Википедия (англ.)", "https://en.wikipedia.org/wiki/Dashi-Dorzho_Itigilov"]]},
+  {"n": 3, "date": "2026-12-23", "title": "Атлас и живая стена",
+   "lead": "За эти рисунки бурятские монахи ночью встали живой стеной.",
+   "text": "Атлас тибетской медицины: около десяти тысяч рисунков, тело в нём это дворец, сердце царь, а пульс сравнивали с песней жаворонка. В мае 1998 года монахи защищали атлас у Одигитриевского собора в Улан-Удэ.",
+   "notes": ["Число листов и число копий в источниках разное.", "Листы атласа нарисованы для ролика, это не копии настоящих."],
+   "sources": [["Монголоведение", "https://mongoloved.kigiran.com/jour/article/download/739/518"], ["Вокруг света: как читать атлас", "https://www.vokrugsveta.ru/history/chertogi-tela-kak-chitat-atlas-tibetskoi-mediciny-i-chto-oznachayut-zashifrovannye-v-nem-simvoly-id7333825/"], ["Buddhistdoor", "https://www.buddhistdoor.net/news/museum-of-history-of-buryatia-holds-20th-anniversary-exhibition-of-the-atlas-of-tibetan-medicine/"], ["Keston News", "https://www.keston.org.uk/kns/misc/kns-buddhist-sacred-object-still-in-state-hands.html"], ["Коммерсантъ", "https://www.kommersant.ru/doc/197295"]]},
+  {"n": 4, "date": "2026-12-25", "title": "Тайный план Бадмаева",
+   "lead": "Бурятский врач пообещал царю Монголию, Тибет и Китай. Без единого выстрела.",
+   "text": "Пётр Бадмаев вырос в степи, а лечил царскую семью. На его фантастический план дали два миллиона рублей, а потом царь умер, и всё рухнуло. Через 18 лет монгольские князья сами приехали в Петербург просить о покровительстве.",
+   "notes": ["Год рождения Бадмаева спорный: 1849, 1851 или 1810.", "Записка, газета, карта и монеты нарисованы для ролика. Лица и обстановка условные."],
+   "sources": [["ИГУ, исторический факультет", "https://history.bgu.ru/dl.ashx?id=3058"], ["Mongolica, 2021", "https://www.orientalstudies.ru/rus/images/pdf/journals/p_mongolica_24_1_2021_01_grayivoronsky.pdf"], ["Вокруг света: «Белый царь»", "https://www.vokrugsveta.ru/articles/belyi-car-dlya-narodov-vostoka-kak-buryatskii-vrach-kitai-zavoevyval-id729085/"], ["Воспоминания внука, Б. Гусев", "http://ricolor.org/history/eng/medicina/badmaev/"]]}
+ ]
+}
